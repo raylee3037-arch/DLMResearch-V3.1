@@ -1,0 +1,7 @@
+# Install platform-matched PyTorch separately; the 26B loader uses BF16.
+transformers==5.11.0
+accelerate==1.13.0
+tokenizers==0.22.2
+huggingface-hub==1.21.0
+safetensors==0.8.0
+numpy>=1.26,<3
